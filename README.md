@@ -17,6 +17,7 @@ python -m http.server 8000
 
 - `index.html`：畫面、動畫與劇情
 - `audio.js`：配樂與音效（MP3，以 base64 存放）
+- `preview.jpg`、`icon.png`：分享網址時的預覽圖與小圖示
 
 ## 聲音素材
 
