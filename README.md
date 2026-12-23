@@ -16,8 +16,15 @@ python -m http.server 8000
 ## 檔案
 
 - `index.html`：畫面、動畫與劇情
-- `audio.js`：配樂與音效（MP3，以 base64 存放）
-- `preview.jpg`、`icon.png`：分享網址時的預覽圖與小圖示
+- `sfx.js`：音效（MP3，以 base64 存放），最先載入
+- `music.mp3`：配樂，邊下載邊播，不會卡住開場
+- `audio.js`：配樂加音效的完整包，只有直接打開檔案時才用
+- `preview.jpg`、`icon.png`、`icon-64.png`：分享網址時的預覽圖與小圖示
+- `CNAME`：自訂網域
+
+## 改文字時
+
+為了載入快，字型只下載頁面用到的字。改了台詞後，請把新的字加到 `index.html` 開頭 Google Fonts 網址的 `text=` 後面，否則新字會換成系統字型。
 
 ## 流暢度
 
