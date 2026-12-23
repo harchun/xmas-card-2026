@@ -19,6 +19,11 @@ python -m http.server 8000
 - `audio.js`：配樂與音效（MP3，以 base64 存放）
 - `preview.jpg`、`icon.png`：分享網址時的預覽圖與小圖示
 
+## 流暢度
+
+載入時會在觀看者的裝置上實際試畫幾格，從四個畫質等級挑出最適合的；播放中若變慢才會再往下調。
+模型依「在畫面上有多大」切換精細度，湖面倒影與鏡頭外的東西用精簡版或不畫，近看的細節不變。
+
 ## 聲音素材
 
 - 配樂：*We Wish You a Merry Christmas*，Kevin MacLeod（[incompetech.com](https://incompetech.com)），以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權，經剪裁與音量調整
